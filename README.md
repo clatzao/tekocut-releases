@@ -25,7 +25,7 @@ Em computadores mais simples (notebooks com processador fraco ou pouca memória)
 
 ## Android
 
-**[Baixar o TekoCut para Android (TekoCut.apk)](https://github.com/clatzao/tekocut-releases/releases/latest/download/TekoCut.apk)** · Android 10 ou mais novo
+**[Baixar o TekoCut para Android (TekoCut.apk)](https://github.com/clatzao/tekocut-releases/releases/download/v1.9.0/TekoCut.apk)** · Android 10 ou mais novo
 
 O editor completo no celular, com a tela pensada para o toque:
 - como nos editores de celular: o cursor fica parado no meio e a linha do tempo desliza por baixo (arraste para andar no tempo, pinça para zoom);
@@ -133,8 +133,8 @@ O app ainda não foi testado em muitos celulares: avise se algo não funcionar n
 
 ### Controle por IA (opcional)
 - Em **Configurações > Controle por IA**, o TekoCut abre um servidor MCP local (só em 127.0.0.1, com senha).
-- Claude, outros clientes MCP e modelos locais (Ollama) podem editar a linha do tempo, ver quadros e a transcrição, importar e exportar.
-- Cada pedido é um passo de desfazer, e exportar ou apagar sempre pede sua confirmação.
+- Claude, outros clientes MCP e modelos locais (Ollama) podem fazer tudo no editor: editar a linha do tempo, mudar qualquer propriedade de um clipe (contorno do texto, perspectiva, cor, máscaras, quadros-chave…), ver quadros e a transcrição, importar e exportar (com motion blur, HEVC, só um trecho).
+- Cada pedido é um passo de desfazer. Por padrão a IA exporta e apaga sem perguntar; ligue **Perguntar antes de exportar ou apagar** para confirmar antes.
 - Para clientes que só iniciam programas locais (Claude Desktop), use a ponte em `<pasta de instalação>\resources\mcp-bridge.mjs` (precisa do Node.js). A tela de configuração mostra o comando pronto.
 
 ## Legendas automáticas
@@ -178,6 +178,9 @@ Em **Configurações do Windows > Aplicativos**, procure **TekoCut** e clique em
 - Ainda não tem: salvar o seu projeto como modelo, legendas bilíngues/tradução, texto para fala, separar voz e música, aumentar resolução, reenquadrar automaticamente, rastreamento de movimento e cortes curtos automáticos de vídeos longos.
 
 ## Histórico de versões
+
+### 1.10.0 (02/12/2026)
+- Controle por IA sem limites: exporta e apaga sem perguntar (há uma opção para confirmar antes), muda o estilo do texto (contorno, sombra, brilho, curva), qualquer propriedade de um clipe e o projeto inteiro, e exporta com todas as opções (motion blur, HEVC, trecho, taxa de quadros).
 
 ### 1.9.0 (25/11/2026)
 - Motion blur de verdade na exportação (Sutil, Normal, Forte): giros rápidos e trechos acelerados ficam com rastro, como numa câmera.
@@ -224,7 +227,7 @@ Em **Configurações do Windows > Aplicativos**, procure **TekoCut** e clique em
   - 39 efeitos sonoros e 12 músicas de fundo.
 
 ### 1.2.0 (29/10/2026)
-- Primeira versão de Android (prévia), em [TekoCut.apk](https://github.com/clatzao/tekocut-releases/releases/latest/download/TekoCut.apk).
+- Primeira versão de Android (prévia), em [TekoCut.apk](https://github.com/clatzao/tekocut-releases/releases/download/v1.9.0/TekoCut.apk).
 - Pacotes (.tekopack): importe efeitos, transições e animações novos, além de fontes, LUTs e adesivos, num arquivo só. Veja em Configurações > Pacotes.
 - Pacote de exemplo e guia para criar os seus.
 
