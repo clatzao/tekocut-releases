@@ -108,6 +108,7 @@ O app ainda não foi testado em muitos celulares: avise se algo não funcionar n
 - Volume, fade de entrada e saída, extrair o áudio de um vídeo.
 - Gravar narração (com ganho de entrada), normalizar o volume (-14 LUFS), reduzir ruído, melhorar voz, modificador de voz.
 - Sua biblioteca de músicas e efeitos sonoros.
+- 15 músicas reais em domínio público (CC0), de Kevin MacLeod e Rafael Krux (FreePD), para usar em qualquer vídeo sem dar crédito.
 
 ### Exportação
 - MP4 (H.264 ou HEVC), MOV, GIF, MP3/WAV (só áudio), SRT/TXT (legendas).
@@ -178,6 +179,11 @@ Em **Configurações do Windows > Aplicativos**, procure **TekoCut** e clique em
 - Ainda não tem: salvar o seu projeto como modelo, legendas bilíngues/tradução, texto para fala, separar voz e música, aumentar resolução, reenquadrar automaticamente, rastreamento de movimento e cortes curtos automáticos de vídeos longos.
 
 ## Histórico de versões
+
+### 1.11.0 (03/12/2026)
+- Apagar vários projetos de uma vez (ou todos), com lixeira por 7 dias para recuperar ou esvaziar.
+- 15 músicas reais em domínio público (CC0) na biblioteca: aventura, épica, energética, alegre e calma.
+- Arrastar a agulha para a esquerda não a esconde mais atrás dos nomes das faixas.
 
 ### 1.10.0 (02/12/2026)
 - Controle por IA sem limites: exporta e apaga sem perguntar (há uma opção para confirmar antes), muda o estilo do texto (contorno, sombra, brilho, curva), qualquer propriedade de um clipe e o projeto inteiro, e exporta com todas as opções (motion blur, HEVC, trecho, taxa de quadros).
